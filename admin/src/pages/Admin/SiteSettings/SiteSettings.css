@@ -1,0 +1,35 @@
+.dark .site-settings .text-slate-800,
+.dark .site-settings .text-slate-700 {
+  color: rgb(226 232 240) !important;
+}
+
+.dark .site-settings .text-slate-600,
+.dark .site-settings .text-slate-500,
+.dark .site-settings .text-slate-400 {
+  color: rgb(148 163 184) !important;
+}
+
+.dark .site-settings .border-slate-200,
+.dark .site-settings .border-slate-300 {
+  border-color: rgb(71 85 105) !important;
+}
+
+.dark .site-settings input,
+.dark .site-settings select,
+.dark .site-settings textarea {
+  background-color: rgb(30 41 59);
+  border-color: rgb(71 85 105);
+  color: rgb(241 245 249);
+}
+
+.dark .site-settings input::placeholder,
+.dark .site-settings textarea::placeholder {
+  color: rgb(148 163 184);
+}
+
+.dark .site-settings input:focus,
+.dark .site-settings select:focus,
+.dark .site-settings textarea:focus {
+  border-color: rgb(96 165 250);
+  box-shadow: 0 0 0 2px rgb(59 130 246 / 0.2);
+}

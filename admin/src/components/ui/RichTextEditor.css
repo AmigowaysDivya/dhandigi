@@ -1,0 +1,104 @@
+/* ================================
+   CKEditor Dark Mode
+   ================================ */
+
+.dark .rich-text-editor .ck.ck-editor__main>.ck-editor__editable {
+    background: #111827;
+    color: #f8fafc;
+    border-color: #374151;
+}
+
+.dark .rich-text-editor .ck.ck-toolbar {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+.dark .rich-text-editor .ck.ck-toolbar .ck-button {
+    color: #d1d5db;
+}
+
+.dark .rich-text-editor .ck.ck-toolbar .ck-button:hover,
+.dark .rich-text-editor .ck.ck-toolbar .ck-button.ck-on {
+    background: #374151;
+    color: #ffffff;
+}
+
+.dark .rich-text-editor .ck.ck-toolbar .ck-button:focus {
+    box-shadow: 0 0 0 2px rgba(8, 102, 86, 0.4);
+}
+
+.dark .rich-text-editor .ck.ck-editor__editable:focus {
+    border-color: #086656;
+    box-shadow: 0 0 0 1px #086656;
+}
+
+/* Editor text */
+.dark .rich-text-editor .ck-content {
+    color: #f8fafc;
+}
+
+/* Paragraph / headings */
+.dark .rich-text-editor .ck-content h1,
+.dark .rich-text-editor .ck-content h2,
+.dark .rich-text-editor .ck-content h3,
+.dark .rich-text-editor .ck-content h4,
+.dark .rich-text-editor .ck-content h5,
+.dark .rich-text-editor .ck-content h6 {
+    color: #ffffff;
+}
+
+/* Links */
+.dark .rich-text-editor .ck-content a {
+    color: #60a5fa;
+}
+
+/* Blockquote */
+.dark .rich-text-editor .ck-content blockquote {
+    border-left-color: #4b5563;
+    color: #d1d5db;
+}
+
+/* Horizontal line */
+.dark .rich-text-editor .ck-content hr {
+    border-color: #4b5563;
+}
+
+/* Lists */
+.dark .rich-text-editor .ck-content ul,
+.dark .rich-text-editor .ck-content ol {
+    color: #f8fafc;
+}
+
+/* Placeholder */
+.dark .rich-text-editor .ck.ck-editor__editable.ck-placeholder::before {
+    color: #9ca3af;
+}
+
+/* Dropdown panels */
+.dark .rich-text-editor .ck.ck-dropdown__panel {
+    background: #1f2937;
+    border-color: #374151;
+}
+
+/* Dropdown items */
+.dark .rich-text-editor .ck.ck-list__item .ck-button {
+    color: #d1d5db;
+}
+
+.dark .rich-text-editor .ck.ck-list__item .ck-button:hover {
+    background: #374151;
+    color: #ffffff;
+}
+
+/* Input fields inside CKEditor dialogs */
+.dark .rich-text-editor .ck.ck-input {
+    background: #111827;
+    color: #f8fafc;
+    border-color: #4b5563;
+}
+
+/* Dialogs */
+.dark .rich-text-editor .ck.ck-dialog {
+    background: #1f2937;
+    color: #f8fafc;
+}

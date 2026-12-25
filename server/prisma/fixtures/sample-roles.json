@@ -1,0 +1,14 @@
+[
+  {
+    "name": "ADMIN",
+    "description": "Administrator with full access"
+  },
+  {
+    "name": "USER",
+    "description": "Standard application user"
+  },
+  {
+    "name": "MANAGER",
+    "description": "Manager with elevated access"
+  }
+]
