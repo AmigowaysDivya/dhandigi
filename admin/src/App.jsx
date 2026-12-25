@@ -55,6 +55,7 @@ import Paidgoldpayment from "./pages/sellgoldpayment/Paidgoldpayment.jsx";
 
 import Navigation from "./pages/Admin/NavigationManagement/NavigationManagement.jsx";
 import Builder from "./pages/MobileHomePageManagement/HomePageManagement.jsx";
+import Deeplink from "./pages/Admin/DeeplinkManagement/DeeplinkManagement.jsx";
 import EcomBuilder from "./pages/MobileHomePageManagement/EcommerceHomePage.jsx";
 import ChitSchemeList from "./pages/Chit Management/ChitScheme/ChitSchemeList.jsx";
 import ChitGiftList from "./pages/Chit Management/ChitGiftList/ChitGiftList.jsx";
@@ -252,6 +253,7 @@ const App = () => {
                 element={<Paidgoldpayment />}
               />
               <Route path="/navigation-management" element={<Navigation />} />
+              <Route path="/deeplink-management" element={<Deeplink />} />
               <Route path="/contest-management" element={<ContestManage />} />
               <Route path="/contest-notifications" element={<ContestNotifications />} />
               <Route path="/mobile-builder" element={<Builder />} />

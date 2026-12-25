@@ -6790,3 +6790,16 @@ model AmigoWebTheme {
   createdAt    DateTime @default(now())
   updatedAt    DateTime @updatedAt
 }
+
+model DeepLinkManagement {
+  id          Int      @id @default(autoincrement())
+  slug        String   @unique @db.VarChar(100)
+  title       String   @db.VarChar(100)
+  description String   @db.Text
+  footerContent String? @map("footer_content")
+  status      Int      @default(1) @db.SmallInt
+  createdAt   DateTime @default(now()) @map("created_at")
+  updatedAt   DateTime @updatedAt @map("updated_at")
+
+  @@map("deep_link_management")
+}

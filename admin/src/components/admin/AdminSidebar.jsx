@@ -1632,6 +1632,7 @@ export const navItems = [
       { label: "Store Management", path: "/store-management" },
       { label: "Gallery Management", path: "/gallery-management" },
       { label: "Popup Management", path: "/popup-management" },
+      { label: "Deeplink Management", path: "/deeplink-management" },
     ],
   },
 
